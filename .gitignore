@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Experiment data, checkpoints, videos, and large artifacts
+data/
+models/
+outputs/
+third_party/
+assets/
+videos/
+scores/
+visualizations/
+monitor/
+logs/
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+*.bin
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.png
+*.jpg
+*.jpeg
+*.zip
+*.tar
+*.tar.gz
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.tmp
