@@ -20,8 +20,9 @@ import time
 from pathlib import Path
 
 EXP_DIR = Path(os.environ.get("WAN_EXP_DIR", "./outputs/wan_v8t50_post_rope"))
-CODE_ROOT = Path(os.environ.get("WAN_CODE_ROOT", "./third_party/attention_qat_rotate"))
-WAN_SRC = CODE_ROOT / "Wan2.1/wan"
+REPO_ROOT = Path(__file__).resolve().parent.parent
+CODE_ROOT = Path(os.environ.get("WAN_CODE_ROOT", str(REPO_ROOT)))
+WAN_SRC = Path(os.environ.get("WAN_SRC_DIR", str(CODE_ROOT / "third_party/Wan2.1/wan")))
 MODEL_DIR = Path(os.environ.get("WAN_MODEL_DIR", "./models/Wan2.1-T2V-1.3B"))
 REPRO_PY = Path(os.environ.get("WAN_REPRO_PY", sys.executable))
 EVAL_PY = Path(os.environ.get("WAN_EVAL_PY", sys.executable))
